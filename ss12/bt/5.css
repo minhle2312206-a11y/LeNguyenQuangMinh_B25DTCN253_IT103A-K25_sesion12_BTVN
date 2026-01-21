@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8f9fa;
+  padding: 60px 20px;
+  color: #333;
+}
+
+.faq-section {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.faq-header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 40px 32px;
+  text-align: center;
+}
+
+.faq-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.faq-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.faq-list {
+  padding: 16px 0;
+}
+
+details {
+  border-bottom: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+details:last-child {
+  border-bottom: none;
+}
+
+summary {
+  list-style: none;
+  padding: 20px 32px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1e293b;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+}
+
+summary:hover {
+  background: #f1f5f9;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+.arrow {
+  position: absolute;
+  right: 32px;
+  top: 50%;
+  transform: translateY(-50%) rotate(0deg);
+  font-size: 1.4rem;
+  color: #64748b;
+  transition: transform 0.3s ease;
+}
+
+details[open] summary .arrow {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.faq-content {
+  padding: 0 32px 24px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.faq-content p {
+  margin: 12px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .faq-section {
+    margin: 0 16px;
+  }
+
+  .faq-header {
+    padding: 32px 24px;
+  }
+
+  .faq-title {
+    font-size: 1.9rem;
+  }
+
+  summary {
+    padding: 18px 24px;
+    font-size: 1.1rem;
+  }
+
+  .arrow {
+    right: 24px;
+    font-size: 1.3rem;
+  }
+
+  .faq-content {
+    padding: 0 24px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .faq-title {
+    font-size: 1.7rem;
+  }
+
+  .faq-subtitle {
+    font-size: 1rem;
+  }
+
+  summary {
+    padding: 16px 20px;
+    font-size: 1.05rem;
+  }
+
+  .arrow {
+    right: 20px;
+  }
+
+  .faq-content {
+    padding: 0 20px 16px;
+    font-size: 0.95rem;
+  }
+}

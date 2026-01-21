@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bảng Giá - EduLearn</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      padding: 60px 20px;
+      color: #333;
+    }
+
+    .pricing-section {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #212529;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: #6c757d;
+      margin-bottom: 48px;
+    }
+
+    .pricing-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 32px;
+    }
+
+    .pricing-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      width: 100%;
+      max-width: 360px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    .card-highlight {
+      border: 3px solid #0066cc;
+      transform: scale(1.08);
+      z-index: 10;
+    }
+
+    .card-header {
+      padding: 32px 24px 24px;
+      background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    }
+
+    .card-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .card-price {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #0066cc;
+    }
+
+    .card-period {
+      font-size: 1rem;
+      color: #6c757d;
+      margin-top: 4px;
+    }
+
+    .card-features {
+      padding: 28px 24px;
+      text-align: left;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      font-size: 1rem;
+      color: #495057;
+    }
+
+    .check-icon {
+      color: #28a745;
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+
+    .cta-button {
+      display: block;
+      margin: 0 24px 32px;
+      padding: 14px;
+      background-color: #0066cc;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      border-radius: 8px;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .cta-button:hover {
+      background-color: #0055b3;
+      transform: translateY(-2px);
+    }
+
+    .card-basic .cta-button,
+    .card-enterprise .cta-button {
+      background-color: #6c757d;
+    }
+
+    .card-basic .cta-button:hover,
+    .card-enterprise .cta-button:hover {
+      background-color: #5a6268;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .pricing-cards {
+        gap: 24px;
+      }
+
+      .pricing-card {
+        max-width: 340px;
+      }
+
+      .card-highlight {
+        transform: scale(1.05);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .pricing-section {
+        padding: 40px 15px;
+      }
+
+      .pricing-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .pricing-card {
+        max-width: 420px;
+      }
+
+      .card-highlight {
+        transform: scale(1.02);
+      }
+
+      .section-title {
+        font-size: 1.9rem;
+      }
+
+      .card-price {
+        font-size: 2.4rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .card-title {
+        font-size: 1.35rem;
+      }
+
+      .card-price {
+        font-size: 2.2rem;
+      }
+
+      .feature-item {
+        font-size: 0.95rem;
+      }
+
+      .cta-button {
+        font-size: 1rem;
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="pricing-section">
+    <h2 class="section-title">Bảng giá</h2>
+    <p class="section-subtitle">Chọn gói phù hợp với bạn</p>
+    <p style="font-size: 1.05rem; color: #6c757d; margin-bottom: 40px;">
+      Linh hoạt và phù hợp với mọi nhu cầu học tập
+    </p>
+
+    <div class="pricing-cards">
+      <!-- Gói Cơ bản -->
+      <div class="pricing-card">
+        <div class="card-header">
+          <h3 class="card-title">Cơ bản</h3>
+          <div class="card-price">499.000đ</div>
+          <div class="card-period">/tháng</div>
+        </div>
+        <div class="card-features">
+          <div class="feature-item"><span class="check-icon">✔</span>Truy cập 50+ khóa học</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Học trên mọi thiết bị</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Hỗ trợ cộng đồng</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Chứng chỉ</div>
+        </div>
+        <a href="#" class="cta-button">Chọn gói</a>
+      </div>
+
+      <!-- Gói Chuyên nghiệp  -->
+      <div class="pricing-card card-highlight">
+        <div class="card-header">
+          <h3 class="card-title">Chuyên nghiệp</h3>
+          <div class="card-price">999.000đ</div>
+          <div class="card-period">/tháng</div>
+        </div>
+        <div class="card-features">
+          <div class="feature-item"><span class="check-icon">✔</span>Truy cập tất cả khóa học</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Học mọi thiết bị</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Hỗ trợ 1-1 với mentor</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Chứng chỉ sau mỗi khóa học</div>
+        </div>
+        <a href="#" class="cta-button">Chọn gói</a>
+      </div>
+
+      <!-- Gói Doanh nghiệp -->
+      <div class="pricing-card">
+        <div class="card-header">
+          <h3 class="card-title">Doanh nghiệp</h3>
+          <div class="card-price">Liên hệ</div>
+          <div class="card-period"></div>
+        </div>
+        <div class="card-features">
+          <div class="feature-item"><span class="check-icon">✔</span>Tất cả tính năng Pro</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Quản lý nhóm học viên</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Báo cáo tiến độ chi tiết</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Hỗ trợ chuyên sâu</div>
+          <div class="feature-item"><span class="check-icon">✔</span>Khóa học tùy chỉnh</div>
+        </div>
+        <a href="#" class="cta-button">Liên hệ</a>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
